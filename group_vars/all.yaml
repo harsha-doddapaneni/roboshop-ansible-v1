@@ -1,0 +1,16 @@
+ansible_user: ec2-user
+ansible_password: DevOps321
+mongodb_host: mongodb.doddapaneni.online
+redis_host: redis.doddapaneni.online
+mysql_host: mysql.doddapaneni.online
+rabbitmq_host: rabbitmq.doddapaneni.online
+catalogue_host: catalogue.doddapaneni.online
+user_host: user.doddapaneni.online
+cart_host: cart.doddapaneni.online
+shipping_host: shipping.doddapaneni.online
+payment_host: payment.doddapaneni.online
+mysql_root_password: RoboShop@1
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
