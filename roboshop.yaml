@@ -84,3 +84,6 @@
       wait: false
     loop: "{{ instances }}"
     when: action == "delete"
+
+# ansible-playbook roboshop.yaml -e "action=create"
+# ansible-playbook roboshop.yaml -e "action=delete"
