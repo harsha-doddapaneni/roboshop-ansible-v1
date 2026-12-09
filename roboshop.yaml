@@ -29,6 +29,6 @@
     when: action == "create"
     register: ec2_output
 
-  - name: print ec2 creation output
-    debug:
-      msg: "{{ ec2_output }}"
+  # - name: print ec2 creation output
+  #   debug:
+  #     msg: "{{ ec2_output }}"
